@@ -1,0 +1,25 @@
+{
+  "name": "pathology-lab-result-notifier",
+  "version": "1.0.0",
+  "description": "Pathology Lab Result Notifier - Full-Stack MERN Application with DFA Simulation, Regular Expressions, 5-Category Classification and Routing Table Dispatch",
+  "scripts": {
+    "start": "node backend/src/server.js",
+    "seed": "node backend/src/seed/seedData.js",
+    "test": "node backend/src/tests/academicTestSuite.js",
+    "build:frontend": "cd frontend && npm run build",
+    "dev:backend": "cd backend && npm run dev",
+    "dev:frontend": "cd frontend && npm run dev"
+  },
+  "keywords": [
+    "pathology",
+    "dfa",
+    "finite-automata",
+    "regular-expressions",
+    "routing-table",
+    "mern",
+    "laboratory-information-system"
+  ],
+  "author": "Academic Project Team",
+  "license": "MIT"
+}
+
