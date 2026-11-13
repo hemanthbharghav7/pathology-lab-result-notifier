@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Pathology Lab Result Notifier — Complete Enterprise Web Application
 
 An enterprise-grade, full-stack Laboratory Information and Result Notification System built with **React.js, Node.js, Express.js, and MongoDB / Modular Persistence**, integrating formal **Deterministic Finite Automata (DFA)**, **Equivalent Regular Expression Validation**, a **Deterministic Five-Category Classification Engine**, and an intelligent **Routing-Table Dispatcher**.
@@ -222,3 +223,7 @@ To review the complete system:
    - Go to **Classification & Dispatch** to experiment with conflicting clinical keywords and handler capacity limits.
    - Go to **Academic Test Suite** and click **Re-run All Automated Tests** to see all 22 tests pass in real time.
 
+=======
+# pathology-lab-result-notifier
+Pathology Lab Result Notifier – Academic Project
+>>>>>>> e3f95488f0e12c76d7adefc6e173b614ab9d9f9b
